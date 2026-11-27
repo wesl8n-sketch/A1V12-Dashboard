@@ -2,7 +2,7 @@ Asset,Yahoo_Symbol,Status,First_Date,Last_Date,Rows,Notes
 AVUV,Workbook+Yahoo,OK,1993-03-02,2026-11-25,8498,Workbook history + Yahoo gap-fill to 2026-11-25
 BIL,Workbook+Yahoo,OK,2007-05-30,2026-11-25,4906,Workbook history + Yahoo gap-fill to 2026-11-25
 DFSVX,DFSVX,OK,2008-01-02,2026-11-25,4756,Open+Raw+Adj; 70 div events (hist:70 ded:0)
-DXY,DX-Y.NYB,OK,2008-01-02,2026-11-26,4758,Open+Raw+Adj; 0 div events (hist:0 ded:0)
+DXY,DX-Y.NYB,OK,2008-01-02,2026-11-27,4758,Open+Raw+Adj; 0 div events (hist:0 ded:0)
 EFV,EFV,OK,2008-01-02,2026-11-25,4756,Open+Raw+Adj; 38 div events (hist:38 ded:0)
 FBTC,FBTC,OK,2024-01-11,2026-11-25,722,Open+Raw+Adj; 0 div events (hist:0 ded:0)
 FGBPX,FGBPX,OK,2008-01-02,2026-11-25,4756,Open+Raw+Adj; 233 div events (hist:0 ded:233)
@@ -25,7 +25,7 @@ SMH,SMH,OK,2008-01-02,2026-11-25,4756,Open+Raw+Adj; 14 div events (hist:14 ded:0
 SPHB,SPHB,OK,2011-05-05,2026-11-25,3914,Open+Raw+Adj; 60 div events (hist:60 ded:0)
 VEU,Workbook+Yahoo,OK,2007-03-08,2026-11-25,4962,Workbook history + Yahoo gap-fill to 2026-11-25
 VFINX,VFINX,OK,2008-01-02,2026-11-25,4756,Open+Raw+Adj; 75 div events (hist:75 ded:0)
-VIX,^VIX,OK,2008-01-02,2026-11-26,4759,Open+Raw+Adj; 0 div events (hist:0 ded:0)
+VIX,^VIX,OK,2008-01-02,2026-11-27,4760,Open+Raw+Adj; 0 div events (hist:0 ded:0)
 VOO,Workbook+Yahoo,OK,1976-08-31,2026-11-25,12674,Workbook history + Yahoo gap-fill to 2026-11-25
 WOBDX,WOBDX,OK,2008-01-02,2026-11-25,4756,Open+Raw+Adj; 237 div events (hist:0 ded:237)
 XLF,XLF,OK,2008-01-02,2026-11-25,4756,Open+Raw+Adj; 75 div events (hist:75 ded:0)
