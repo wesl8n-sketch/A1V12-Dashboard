@@ -1,34 +1,34 @@
 Asset,Yahoo_Symbol,Status,First_Date,Last_Date,Rows,Notes
-AVUV,Workbook+Yahoo,OK,1993-03-02,2026-12-02,8502,Workbook history + Yahoo gap-fill to 2026-12-02
-BIL,Workbook+Yahoo,OK,2007-05-30,2026-12-02,4910,Workbook history + Yahoo gap-fill to 2026-12-02
-DFSVX,DFSVX,OK,2008-01-02,2026-12-01,4759,Open+Raw+Adj; 70 div events (hist:70 ded:0)
-DXY,DX-Y.NYB,OK,2008-01-02,2026-12-02,4761,Open+Raw+Adj; 0 div events (hist:0 ded:0)
-EFV,EFV,OK,2008-01-02,2026-12-02,4760,Open+Raw+Adj; 38 div events (hist:38 ded:0)
-FBTC,FBTC,OK,2024-01-11,2026-12-02,726,Open+Raw+Adj; 0 div events (hist:0 ded:0)
-FGBPX,FGBPX,OK,2008-01-02,2026-12-01,4759,Open+Raw+Adj; 233 div events (hist:0 ded:233)
-FIKQX,FIKQX,OK,2018-10-04,2026-12-01,2050,Open+Raw+Adj; 104 div events (hist:0 ded:104)
-FIWDX,FIWDX,OK,2018-10-04,2026-12-01,2050,Open+Raw+Adj; 112 div events (hist:0 ded:112)
-FRDM,FRDM,OK,2019-06-14,2026-12-02,1878,Open+Raw+Adj; 25 div events (hist:25 ded:0)
-FSRIX,FSRIX,OK,2008-01-02,2026-12-01,4759,Open+Raw+Adj; 254 div events (hist:0 ded:254)
-IMCB,IMCB,OK,2008-01-02,2026-12-02,4760,Open+Raw+Adj; 76 div events (hist:76 ded:0)
-JBND,JBND,OK,2023-10-12,2026-12-02,788,Open+Raw+Adj; 39 div events (hist:0 ded:39)
-JIVE,Workbook+Yahoo,OK,2005-08-05,2026-12-02,5365,Workbook history + Yahoo gap-fill to 2026-12-02
-JMSFX,JMSFX,OK,2014-11-10,2026-12-01,3032,Open+Raw+Adj; 147 div events (hist:147 ded:0)
-JMSIX,JMSIX,OK,2014-11-10,2026-12-01,3032,Open+Raw+Adj; 147 div events (hist:0 ded:147)
-JPIE,JPIE,OK,2021-11-02,2026-12-02,1276,Open+Raw+Adj; 61 div events (hist:0 ded:61)
-MGK,Workbook+Yahoo,OK,2007-12-21,2026-12-02,4766,Workbook history + Yahoo gap-fill to 2026-12-02
-MGV,Workbook+Yahoo,OK,2007-12-21,2026-12-02,4766,Workbook history + Yahoo gap-fill to 2026-12-02
-MTUM,MTUM,OK,2013-04-18,2026-12-02,3428,Open+Raw+Adj; 54 div events (hist:54 ded:0)
-NERYX,NERYX,OK,2008-01-02,2026-12-01,4759,Open+Raw+Adj; 223 div events (hist:223 ded:0)
-PIMIX,PIMIX,OK,2008-01-02,2026-12-01,4759,Open+Raw+Adj; 239 div events (hist:0 ded:239)
-SMH,SMH,OK,2008-01-02,2026-12-02,4760,Open+Raw+Adj; 14 div events (hist:14 ded:0)
-SPHB,SPHB,OK,2011-05-05,2026-12-02,3918,Open+Raw+Adj; 60 div events (hist:60 ded:0)
-VEU,Workbook+Yahoo,OK,2007-03-08,2026-12-02,4966,Workbook history + Yahoo gap-fill to 2026-12-02
-VFINX,VFINX,OK,2008-01-02,2026-12-01,4759,Open+Raw+Adj; 75 div events (hist:75 ded:0)
-VIX,^VIX,OK,2008-01-02,2026-12-02,4763,Open+Raw+Adj; 0 div events (hist:0 ded:0)
-VOO,Workbook+Yahoo,OK,1976-08-31,2026-12-02,12678,Workbook history + Yahoo gap-fill to 2026-12-02
-WOBDX,WOBDX,OK,2008-01-02,2026-12-01,4759,Open+Raw+Adj; 237 div events (hist:0 ded:237)
-XLF,XLF,OK,2008-01-02,2026-12-02,4760,Open+Raw+Adj; 75 div events (hist:75 ded:0)
-XLG,XLG,OK,2008-01-02,2026-12-02,4760,Open+Raw+Adj; 73 div events (hist:73 ded:0)
-XLRE,XLRE,OK,2015-10-08,2026-12-02,2804,Open+Raw+Adj; 44 div events (hist:44 ded:0)
-XLV,XLV,OK,2008-01-02,2026-12-02,4760,Open+Raw+Adj; 76 div events (hist:76 ded:0)
+AVUV,Workbook+Yahoo,OK,1993-03-02,2026-12-03,8503,Workbook history + Yahoo gap-fill to 2026-12-03
+BIL,Workbook+Yahoo,OK,2007-05-30,2026-12-03,4911,Workbook history + Yahoo gap-fill to 2026-12-03
+DFSVX,DFSVX,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 70 div events (hist:70 ded:0)
+DXY,DX-Y.NYB,OK,2008-01-02,2026-12-03,4762,Open+Raw+Adj; 0 div events (hist:0 ded:0)
+EFV,EFV,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 38 div events (hist:38 ded:0)
+FBTC,FBTC,OK,2024-01-11,2026-12-03,727,Open+Raw+Adj; 0 div events (hist:0 ded:0)
+FGBPX,FGBPX,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 233 div events (hist:0 ded:233)
+FIKQX,FIKQX,OK,2018-10-04,2026-12-03,2052,Open+Raw+Adj; 104 div events (hist:0 ded:104)
+FIWDX,FIWDX,OK,2018-10-04,2026-12-03,2052,Open+Raw+Adj; 112 div events (hist:0 ded:112)
+FRDM,FRDM,OK,2019-06-14,2026-12-03,1879,Open+Raw+Adj; 25 div events (hist:25 ded:0)
+FSRIX,FSRIX,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 254 div events (hist:0 ded:254)
+IMCB,IMCB,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 76 div events (hist:76 ded:0)
+JBND,JBND,OK,2023-10-12,2026-12-03,789,Open+Raw+Adj; 39 div events (hist:0 ded:39)
+JIVE,Workbook+Yahoo,OK,2005-08-05,2026-12-03,5366,Workbook history + Yahoo gap-fill to 2026-12-03
+JMSFX,JMSFX,OK,2014-11-10,2026-12-03,3034,Open+Raw+Adj; 147 div events (hist:147 ded:0)
+JMSIX,JMSIX,OK,2014-11-10,2026-12-03,3034,Open+Raw+Adj; 147 div events (hist:0 ded:147)
+JPIE,JPIE,OK,2021-11-02,2026-12-03,1277,Open+Raw+Adj; 61 div events (hist:0 ded:61)
+MGK,Workbook+Yahoo,OK,2007-12-21,2026-12-03,4767,Workbook history + Yahoo gap-fill to 2026-12-03
+MGV,Workbook+Yahoo,OK,2007-12-21,2026-12-03,4767,Workbook history + Yahoo gap-fill to 2026-12-03
+MTUM,MTUM,OK,2013-04-18,2026-12-03,3429,Open+Raw+Adj; 54 div events (hist:54 ded:0)
+NERYX,NERYX,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 224 div events (hist:224 ded:0)
+PIMIX,PIMIX,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 239 div events (hist:0 ded:239)
+SMH,SMH,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 14 div events (hist:14 ded:0)
+SPHB,SPHB,OK,2011-05-05,2026-12-03,3919,Open+Raw+Adj; 60 div events (hist:60 ded:0)
+VEU,Workbook+Yahoo,OK,2007-03-08,2026-12-03,4967,Workbook history + Yahoo gap-fill to 2026-12-03
+VFINX,VFINX,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 75 div events (hist:75 ded:0)
+VIX,^VIX,OK,2008-01-02,2026-12-03,4764,Open+Raw+Adj; 0 div events (hist:0 ded:0)
+VOO,Workbook+Yahoo,OK,1976-08-31,2026-12-03,12679,Workbook history + Yahoo gap-fill to 2026-12-03
+WOBDX,WOBDX,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 238 div events (hist:0 ded:238)
+XLF,XLF,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 75 div events (hist:75 ded:0)
+XLG,XLG,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 73 div events (hist:73 ded:0)
+XLRE,XLRE,OK,2015-10-08,2026-12-03,2805,Open+Raw+Adj; 44 div events (hist:44 ded:0)
+XLV,XLV,OK,2008-01-02,2026-12-03,4761,Open+Raw+Adj; 76 div events (hist:76 ded:0)
