@@ -12,11 +12,11 @@ EMA warmup,PASS,Price history from 2008-01-01; EMA89 warm by 2011-01-01; portfol
 Cooldown rule,PASS,"2 trading days after any trade (Growth<->Value, uniform)"
 Open-price execution,PASS,Trade-day return split at open price; fallback to prior close if open missing
 Allocation assets resolve to live data,PASS,All Production_Assets have OK price data
-Adjusted composite rows,PASS,12693
-Raw composite rows,PASS,12693
-Signal rows,PASS,4780
+Adjusted composite rows,PASS,12695
+Raw composite rows,PASS,12695
+Signal rows,PASS,4781
 Trade ledger rows,PASS,94
-Portfolio values rows,PASS,4015
+Portfolio values rows,PASS,4016
 Latest signal date,PASS,2026-12-23 00:00:00
 Latest portfolio date,PASS,2026-12-23 00:00:00
 Portfolio rebalancing,PASS,Annual (first trading day of each year) for multi-asset models; continuous blend for single-asset models
