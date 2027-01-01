@@ -1130,8 +1130,21 @@ def build_adjusted_open(comp_raw, comp_adj, comp_open):
         raw_close = merged[f"{t}_raw"]
         adj_close = merged[f"{t}_adj"]
         raw_open  = merged[t]
+        # FIX (2027-01): the workbook-sourced Open history is ALREADY on the
+        # adjusted scale (it tracks Adj Close within ~0.5% in every year
+        # 2007-2026), while Yahoo gap-fill opens are genuinely raw. Scaling
+        # every row unconditionally double-adjusted the workbook period,
+        # which created one-day NAV jumps on every switch day of size
+        # (adj/raw of old holding) / (adj/raw of new holding) -- e.g. ~+26%
+        # on MGK->MGV in 2011 (0.861/0.684), shrinking toward 0 as the
+        # adj/raw gap closes near the present. Apply the factor only to rows
+        # whose open is closer to the raw close than to the adjusted close.
+        with np.errstate(divide="ignore", invalid="ignore"):
+            dist_raw = (raw_open / raw_close - 1.0).abs()
+            dist_adj = (raw_open / adj_close - 1.0).abs()
+        already_adj = (dist_adj < dist_raw).fillna(False).values
         factor = np.where(
-            (raw_close.notna()) & (raw_close > 0) & adj_close.notna(),
+            (raw_close.notna()) & (raw_close > 0) & adj_close.notna() & (~already_adj),
             adj_close / raw_close,
             1.0,
         )
